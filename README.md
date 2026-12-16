@@ -1,6 +1,6 @@
 # XCPC 代码仓库
 
-本仓库按 **平台 → 比赛/题号** 归档，共有 349 个非空 C++ 源文件：331 个题目及历史实现文件和 18 个算法模板。题目链接、代码状态与源码入口汇总如下。
+本仓库按 **平台 → 比赛/题号** 归档，共有 355 个非空 C++ 源文件：337 个题目及历史实现文件和 18 个算法模板。题目链接、代码状态与源码入口汇总如下。
 
 ## 状态说明
 
@@ -14,9 +14,9 @@
 
 ## 当前验证结果
 
-- 最近一次全仓语法检查覆盖当时的 180 个 `.cpp` 文件；此后新增的 169 个源码按用户要求仅做轻量静态整理，不重复全仓编译。
+- 最近一次全仓语法检查覆盖当时的 180 个 `.cpp` 文件；此后新增的 175 个源码按用户要求仅做轻量静态整理，不重复全仓编译。
 - 已完成的样例或构造回归记录为：35 个文件、64 组检查，64/64 组通过。本轮不增加批量运行回归计数；P2662 与 P3868 的本地边界缺陷均已单独标注。
-- 样例通过不等于在线评测通过；AtCoder、洛谷、Codeforces 新增题目及账号状态最近于 2026-11-17 核对，QOJ 新增题目元数据最近于 2026-11-17 核对，CSES 新增题目元数据最近于 2026-11-08 核对，CCPC2026 网络热身赛第二场最近于 2026-10-13 核对，其余平台的历史核对日期见各目录 README。
+- 样例通过不等于在线评测通过。2026-12-16 核对了洛谷新增题面、洛谷与 Codeforces 已归档题目的账号状态，以及 AtCoder 的 ABC233 D 和 ABC471 F。QOJ、CSES 新增题目元数据分别于 2026-11-17、2026-11-08 核对，CCPC2026 网络热身赛第二场最近于 2026-10-13 核对，其余平台的历史核对日期见各目录 README。
 
 ## AtCoder
 
@@ -57,7 +57,7 @@
 | ABC 221 | [C - Select Mul](https://atcoder.jp/contests/abc221/tasks/abc221_c) | [ABC221_C_Select Mul.cpp](./AtCoder/ABC221_C_Select%20Mul.cpp) | 已通过 | 二进制枚举、排序、数位构造 |
 | ABC 229 | [C - Cheese](https://atcoder.jp/contests/abc229/tasks/abc229_c) | [ABC229_C_Cheese.cpp](./AtCoder/ABC229_C_Cheese.cpp) | 已通过 | 贪心、排序 |
 | ABC 229 | [D - Longest X](https://atcoder.jp/contests/abc229/tasks/abc229_d) | [ABC229_D_Longest X.cpp](./AtCoder/ABC229_D_Longest%20X.cpp) | 已通过 | 滑动窗口、双指针、前缀和 |
-| ABC 233 | [D - Count Interval](https://atcoder.jp/contests/abc233/tasks/abc233_d) | [ABC233_D_Count Interval.cpp](./AtCoder/ABC233_D_Count%20Interval.cpp) | 待验证 | 前缀和、频次映射、子数组计数 |
+| ABC 233 | [D - Count Interval](https://atcoder.jp/contests/abc233/tasks/abc233_d) | [ABC233_D_Count Interval.cpp](./AtCoder/ABC233_D_Count%20Interval.cpp) | 已通过 | 前缀和、频次映射、子数组计数 |
 | ABC 239 | [E - Subtree K-th Max](https://atcoder.jp/contests/abc239/tasks/abc239_e) | [ABC239_E_Subtree K-th Max.cpp](./AtCoder/ABC239_E_Subtree%20K-th%20Max.cpp) | 已通过 | 树上 DFS、Top-K 合并 |
 | ABC 240 | [C - Jumping Takahashi](https://atcoder.jp/contests/abc240/tasks/abc240_c) | [ABC240_C_Jumping Takahashi.cpp](./AtCoder/ABC240_C_Jumping%20Takahashi.cpp) | 已通过 | 动态规划、可达性 |
 | ABC 245 | [C - Choose Elements](https://atcoder.jp/contests/abc245/tasks/abc245_c) | [ABC245_C_Choose Elements.cpp](./AtCoder/ABC245_C_Choose%20Elements.cpp) | 已通过 | 动态规划、状态压缩 |
@@ -141,6 +141,8 @@
 | P1908 | [逆序对](https://www.luogu.com.cn/problem/P1908) | [P1908_逆序对.cpp](./LuoGu/P1908_逆序对.cpp) | 已通过 | 离散化、树状数组、逆序对 |
 | P1939 | [矩阵加速（数列）](https://www.luogu.com.cn/problem/P1939) | [P1939_矩阵加速（数列）.cpp](./LuoGu/P1939_矩阵加速（数列）.cpp) | 已通过 | 矩阵快速幂、三阶线性递推 |
 | P1962 | [斐波那契数列](https://www.luogu.com.cn/problem/P1962) | [P1962_斐波那契数列.cpp](./LuoGu/P1962_斐波那契数列.cpp) | 已通过 | 矩阵快速幂、斐波那契数列 |
+| P1969 | [积木大赛](https://www.luogu.com.cn/problem/P1969) | [P1969_积木大赛.cpp](./LuoGu/P1969_积木大赛.cpp) | 已通过 | 贪心、差分、正差分求和 |
+| P2004 | [领地选择](https://www.luogu.com.cn/problem/P2004) | [P2004_领地选择.cpp](./LuoGu/P2004_领地选择.cpp) | 已通过（账号；本地有内存风险） | 二维前缀和、枚举正方形；两个静态数组共约 1.49 GiB |
 | P2014 | [选课](https://www.luogu.com.cn/problem/P2014) | [P2014_选课.cpp](./LuoGu/P2014_选课.cpp) | 已通过 | 依赖型树上背包、虚拟根 |
 | P2015 | [二叉苹果树](https://www.luogu.com.cn/problem/P2015) | [P2015_二叉苹果树.cpp](./LuoGu/P2015_二叉苹果树.cpp) | 已通过 | 树形动态规划、树上背包 |
 | P2036 | [PERKET](https://www.luogu.com.cn/problem/P2036) | [P2036_PERKET.cpp](./LuoGu/P2036_PERKET.cpp) | 已通过 | 子集枚举、暴力搜索 |
@@ -148,15 +150,18 @@
 | P2197 | [Nim 游戏](https://www.luogu.com.cn/problem/P2197) | [P2197_Nim 游戏.cpp](./LuoGu/P2197_Nim%20游戏.cpp) | 已通过 | 博弈论、Nim 异或 |
 | P2240 | [部分背包问题](https://www.luogu.com.cn/problem/P2240) | [P2240_部分背包问题.cpp](./LuoGu/P2240_部分背包问题.cpp) | 已通过 | 贪心、排序 |
 | P2371 | [墨墨的等式](https://www.luogu.com.cn/problem/P2371) | [P2371_墨墨的等式.cpp](./LuoGu/P2371_墨墨的等式.cpp) | 已通过 | 同余最短路、Dijkstra、区间计数 |
+| P2426 | [删数](https://www.luogu.com.cn/problem/P2426) | [P2426_删数.cpp](./LuoGu/P2426_删数.cpp) | 已通过 | 线性动态规划、枚举末段起点 |
 | P2577 | [午餐](https://www.luogu.com.cn/problem/P2577) | [P2577_午餐.cpp](./LuoGu/P2577_午餐.cpp) | 已通过 | 排序、动态规划、双队列调度 |
 | P2627 | [Mowing the Lawn G](https://www.luogu.com.cn/problem/P2627) | [P2627_Mowing the Lawn G.cpp](./LuoGu/P2627_Mowing%20the%20Lawn%20G.cpp) | 已通过 | 动态规划、单调队列、补集转化 |
 | P2648 | [赚钱](https://www.luogu.com.cn/problem/P2648) | [P2648_赚钱.cpp](./LuoGu/P2648_赚钱.cpp) | 已通过 | Floyd、最大收益路径、正环检测 |
 | P2662 | [牛场围栏](https://www.luogu.com.cn/problem/P2662) | [P2662_牛场围栏.cpp](./LuoGu/P2662_牛场围栏.cpp) | 已通过（账号；本地需修正） | 同余最短路、最大不可表示数；缺少 gcd 无解判断 |
 | P2670 | [扫雷游戏](https://www.luogu.com.cn/problem/P2670) | [P2670_扫雷游戏.cpp](./LuoGu/P2670_扫雷游戏.cpp) | 已通过 | 网格模拟 |
 | P2758 | [编辑距离](https://www.luogu.com.cn/problem/P2758) | [P2758_编辑距离.cpp](./LuoGu/P2758_编辑距离.cpp) | 已通过 | 字符串动态规划、编辑距离 |
+| P2879 | [Tallest Cow S](https://www.luogu.com.cn/problem/P2879) | [P2879_Tallest Cow S.cpp](./LuoGu/P2879_Tallest%20Cow%20S.cpp) | 已通过（账号；本地需修正） | 区间差分、关系去重、前缀和；关系数误读为 `n` 而非 `r` |
 | P3304 | [直径](https://www.luogu.com.cn/problem/P3304) | [P3304_直径.cpp](./LuoGu/P3304_直径.cpp) | 未完成 | 树的直径；尚缺公共边数量 |
 | P3367 | [并查集](https://www.luogu.com.cn/problem/P3367) | [P3367_并查集.cpp](./LuoGu/P3367_并查集.cpp) | 已通过 | 并查集、路径压缩 |
 | P3376 | [网络最大流](https://www.luogu.com.cn/problem/P3376) | [P3376_网络最大流.cpp](./LuoGu/P3376_网络最大流.cpp) | 已通过 | Dinic、分层图、当前弧优化 |
+| P3377 | [可并堆 1](https://www.luogu.com.cn/problem/P3377) | [P3377_可并堆 1.cpp](./LuoGu/P3377_可并堆%201.cpp) | 已通过 | 左偏树、并查集、路径压缩 |
 | P3379 | [最近公共祖先（LCA）](https://www.luogu.com.cn/problem/P3379) | [P3379_最近公共祖先.cpp](./LuoGu/P3379_最近公共祖先.cpp) | 已通过 | 倍增、LCA、树上查询 |
 | P3382 | [三分](https://www.luogu.com.cn/problem/P3382) | [P3382_三分.cpp](./LuoGu/P3382_三分.cpp) | 已通过 | 三分搜索、Horner 法求值 |
 | P3390 | [矩阵快速幂](https://www.luogu.com.cn/problem/P3390) | [P3390_矩阵快速幂.cpp](./LuoGu/P3390_矩阵快速幂.cpp) | 已通过（账号；本地需修正） | 矩阵快速幂；负元素尚未归一化到模域 |
@@ -171,6 +176,7 @@
 | P4377 | [Talent Show G](https://www.luogu.com.cn/problem/P4377) | [P4377_Talent Show G.cpp](./LuoGu/P4377_Talent%20Show%20G.cpp) | 已通过 | 01 分数规划、二分答案、01 背包 |
 | P4549 | [裴蜀定理](https://www.luogu.com.cn/problem/P4549) | [P4549_裴蜀定理.cpp](./LuoGu/P4549_裴蜀定理.cpp) | 已通过 | 裴蜀定理、最大公约数 |
 | P4551 | [最长异或路径](https://www.luogu.com.cn/problem/P4551) | [P4551_最长异或路径.cpp](./LuoGu/P4551_最长异或路径.cpp) | 已通过 | 树上前缀异或、DFS、01 字典树 |
+| P4552 | [IncDec Sequence](https://www.luogu.com.cn/problem/P4552) | [P4552_IncDec Sequence.cpp](./LuoGu/P4552_IncDec%20Sequence.cpp) | 已通过 | 差分、贪心、正负差分配对 |
 | P4568 | [飞行路线](https://www.luogu.com.cn/problem/P4568) | [P4568_飞行路线.cpp](./LuoGu/P4568_飞行路线.cpp) | 已通过 | 分层图、Dijkstra、免费边状态 |
 | P4777 | [扩展中国剩余定理（EXCRT）](https://www.luogu.com.cn/problem/P4777) | [P4777_扩展中国剩余定理（EXCRT）.cpp](./LuoGu/P4777_扩展中国剩余定理（EXCRT）.cpp) | 已通过 | 扩展中国剩余定理、扩展欧几里得 |
 | P5019 | [铺设道路](https://www.luogu.com.cn/problem/P5019) | [P5019_铺设道路.cpp](./LuoGu/P5019_铺设道路.cpp) | 已通过 | 贪心、差分 |
@@ -293,7 +299,7 @@
 | 580D | [Kefa and Dishes](https://codeforces.com/problemset/problem/580/D) | [580D_Kefa and Dishes.cpp](./CodeForces/580D_Kefa%20and%20Dishes.cpp) | 已通过 | 状压动态规划 |
 | 621C | [Wet Shark and Flowers](https://codeforces.com/problemset/problem/621/C) | [621C_Wet Shark and Flowers.cpp](./CodeForces/621C_Wet%20Shark%20and%20Flowers.cpp) | 已通过 | 概率、区间倍数计数、期望线性性 |
 | 665E | [Beautiful Subarrays](https://codeforces.com/problemset/problem/665/E) | [665E_Beautiful Subarrays.cpp](./CodeForces/665E_Beautiful%20Subarrays.cpp) | 已通过 | 前缀异或、01 字典树、子数组计数 |
-| 701C | [They Are Everywhere](https://codeforces.com/problemset/problem/701/C) | [701C_They Are Everywhere.cpp](./CodeForces/701C_They%20Are%20Everywhere.cpp) | 待验证 | 滑动窗口、双指针、字符计数 |
+| 701C | [They Are Everywhere](https://codeforces.com/problemset/problem/701/C) | [701C_They Are Everywhere.cpp](./CodeForces/701C_They%20Are%20Everywhere.cpp) | 已通过 | 滑动窗口、双指针、字符计数 |
 | 706D | [Vasiliy's Multiset](https://codeforces.com/problemset/problem/706/D) | [706D_Vasiliy's Multiset.cpp](./CodeForces/706D_Vasiliy's%20Multiset.cpp) | 已通过 | 01 字典树、动态多重集合、最大异或 |
 | 923C | [Perfect Security](https://codeforces.com/problemset/problem/923/C) | [923C_Perfect Security.cpp](./CodeForces/923C_Perfect%20Security.cpp) | 已通过 | 01 字典树、贪心、可删除多重集合 |
 | 977A | [Wrong Subtraction](https://codeforces.com/problemset/problem/977/A) | [977A_Wrong Subtraction.cpp](./CodeForces/977A_Wrong%20Subtraction.cpp) | 已通过 | 模拟、数位 |
@@ -383,7 +389,7 @@
 
 比赛与题面入口见 [Qoj/README.md](./Qoj/README.md)、[ccpc_women_2024/README.md](./ccpc_women_2024/README.md)、[ccpc_women_2025/README.md](./ccpc_women_2025/README.md) 和 [ccpc_women_2026/README.md](./ccpc_women_2026/README.md)。
 
-Codeforces 账号 `Moyichen0219` 的在线记录已核对；仓库中的 50 道 Codeforces 题目里有 48 道存在 `Accepted` 提交，701C 暂无匹配提交，1368B 的本地实现尚未完成且账号只有 Runtime Error 记录。
+Codeforces 账号 `Moyichen0219` 在已归档的 50 道题中有 49 道存在 `Accepted` 提交。1368B 的本地实现尚未完成，账号只有 4 次 Runtime Error 记录。
 
 ## 知识总结
 

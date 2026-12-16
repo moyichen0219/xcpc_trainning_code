@@ -1,7 +1,7 @@
 // 比赛：AtCoder Beginner Contest 233
 // 题目：D - Count Interval
 // 链接：https://atcoder.jp/contests/abc233/tasks/abc233_d
-// 状态：待验证
+// 状态：已通过
 // 算法：前缀和、频次映射、子数组计数
 
 #include<bits/stdc++.h>

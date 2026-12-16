@@ -1,6 +1,6 @@
 # 洛谷代码索引
 
-题目元数据最近核对日期：2026-11-17；账号状态最近核对日期：2026-11-17。账号 `Moyichen2007`（UID `625985`）练习页中列入“已通过的题目”的完整仓库源码标为“已通过”。
+题目元数据最近核对日期：2026-12-16；账号状态最近核对日期：2026-12-16。账号 `Moyichen2007`（UID `625985`）练习页中列入“已通过的题目”的完整仓库源码标为“已通过”。
 
 | 题号 | 题目 | 源码 | 状态 | 算法标签 |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,8 @@
 | P1908 | [逆序对](https://www.luogu.com.cn/problem/P1908) | [P1908_逆序对.cpp](./P1908_逆序对.cpp) | 已通过 | 离散化、树状数组、逆序对 |
 | P1939 | [矩阵加速（数列）](https://www.luogu.com.cn/problem/P1939) | [P1939_矩阵加速（数列）.cpp](./P1939_矩阵加速（数列）.cpp) | 已通过 | 矩阵快速幂、三阶线性递推 |
 | P1962 | [斐波那契数列](https://www.luogu.com.cn/problem/P1962) | [P1962_斐波那契数列.cpp](./P1962_斐波那契数列.cpp) | 已通过 | 矩阵快速幂、斐波那契数列 |
+| P1969 | [[NOIP 2013 提高组] 积木大赛](https://www.luogu.com.cn/problem/P1969) | [P1969_积木大赛.cpp](./P1969_积木大赛.cpp) | 已通过 | 贪心、差分、正差分求和 |
+| P2004 | [领地选择](https://www.luogu.com.cn/problem/P2004) | [P2004_领地选择.cpp](./P2004_领地选择.cpp) | 已通过（账号；本地有内存风险） | 二维前缀和、枚举正方形；两个静态数组共约 1.49 GiB |
 | P2014 | [[CTSC1997] 选课](https://www.luogu.com.cn/problem/P2014) | [P2014_选课.cpp](./P2014_选课.cpp) | 已通过 | 依赖型树上背包、虚拟根 |
 | P2015 | [二叉苹果树](https://www.luogu.com.cn/problem/P2015) | [P2015_二叉苹果树.cpp](./P2015_二叉苹果树.cpp) | 已通过 | 树形动态规划、树上背包 |
 | P2036 | [[COCI 2008/2009 #2] PERKET](https://www.luogu.com.cn/problem/P2036) | [P2036_PERKET.cpp](./P2036_PERKET.cpp) | 已通过 | 子集枚举、暴力搜索 |
@@ -51,15 +53,18 @@
 | P2197 | [【模板】Nim 游戏](https://www.luogu.com.cn/problem/P2197) | [P2197_Nim 游戏.cpp](./P2197_Nim%20游戏.cpp) | 已通过 | 博弈论、Nim 异或 |
 | P2240 | [[深基12.例1] 部分背包问题](https://www.luogu.com.cn/problem/P2240) | [P2240_部分背包问题.cpp](./P2240_部分背包问题.cpp) | 已通过 | 贪心、按单位价值排序 |
 | P2371 | [[国家集训队] 墨墨的等式](https://www.luogu.com.cn/problem/P2371) | [P2371_墨墨的等式.cpp](./P2371_墨墨的等式.cpp) | 已通过 | 同余最短路、Dijkstra、区间计数 |
+| P2426 | [删数](https://www.luogu.com.cn/problem/P2426) | [P2426_删数.cpp](./P2426_删数.cpp) | 已通过 | 线性动态规划、枚举末段起点 |
 | P2577 | [[ZJOI2005] 午餐](https://www.luogu.com.cn/problem/P2577) | [P2577_午餐.cpp](./P2577_午餐.cpp) | 已通过 | 排序、动态规划、双队列调度 |
 | P2627 | [[USACO11OPEN] Mowing the Lawn G](https://www.luogu.com.cn/problem/P2627) | [P2627_Mowing the Lawn G.cpp](./P2627_Mowing%20the%20Lawn%20G.cpp) | 已通过 | 动态规划、单调队列、补集转化 |
 | P2648 | [赚钱](https://www.luogu.com.cn/problem/P2648) | [P2648_赚钱.cpp](./P2648_赚钱.cpp) | 已通过 | Floyd、最大收益路径、正环检测 |
+| P2662 | [[WC2002] 牛场围栏](https://www.luogu.com.cn/problem/P2662) | [P2662_牛场围栏.cpp](./P2662_牛场围栏.cpp) | 已通过（账号；本地需修正） | 同余最短路、最大不可表示数；缺少 gcd 无解判断 |
 | P2670 | [[NOIP 2015 普及组] 扫雷游戏](https://www.luogu.com.cn/problem/P2670) | [P2670_扫雷游戏.cpp](./P2670_扫雷游戏.cpp) | 已通过 | 网格模拟、八方向枚举 |
 | P2758 | [编辑距离](https://www.luogu.com.cn/problem/P2758) | [P2758_编辑距离.cpp](./P2758_编辑距离.cpp) | 已通过 | 字符串动态规划、编辑距离 |
-| P2662 | [[WC2002] 牛场围栏](https://www.luogu.com.cn/problem/P2662) | [P2662_牛场围栏.cpp](./P2662_牛场围栏.cpp) | 已通过（账号；本地需修正） | 同余最短路、最大不可表示数；缺少 gcd 无解判断 |
+| P2879 | [[USACO07JAN] Tallest Cow S](https://www.luogu.com.cn/problem/P2879) | [P2879_Tallest Cow S.cpp](./P2879_Tallest%20Cow%20S.cpp) | 已通过（账号；本地需修正） | 区间差分、关系去重、前缀和；关系数误读为 `n` 而非 `r` |
 | P3304 | [[SDOI2013] 直径](https://www.luogu.com.cn/problem/P3304) | [P3304_直径.cpp](./P3304_直径.cpp) | 未完成 | 树的直径；尚缺公共边数量 |
 | P3367 | [【模板】并查集](https://www.luogu.com.cn/problem/P3367) | [P3367_并查集.cpp](./P3367_并查集.cpp) | 已通过 | 并查集、路径压缩 |
 | P3376 | [【模板】网络最大流](https://www.luogu.com.cn/problem/P3376) | [P3376_网络最大流.cpp](./P3376_网络最大流.cpp) | 已通过 | Dinic、分层图、当前弧优化 |
+| P3377 | [【模板】可并堆 1](https://www.luogu.com.cn/problem/P3377) | [P3377_可并堆 1.cpp](./P3377_可并堆%201.cpp) | 已通过 | 左偏树、并查集、路径压缩 |
 | P3379 | [【模板】最近公共祖先（LCA）](https://www.luogu.com.cn/problem/P3379) | [P3379_最近公共祖先.cpp](./P3379_最近公共祖先.cpp) | 已通过 | 倍增、LCA、树上查询 |
 | P3382 | [三分](https://www.luogu.com.cn/problem/P3382) | [P3382_三分.cpp](./P3382_三分.cpp) | 已通过 | 三分搜索、Horner 法求值 |
 | P3390 | [【模板】矩阵快速幂](https://www.luogu.com.cn/problem/P3390) | [P3390_矩阵快速幂.cpp](./P3390_矩阵快速幂.cpp) | 已通过（账号；本地需修正） | 矩阵快速幂；负元素尚未归一化到模域 |
@@ -74,6 +79,7 @@
 | P4377 | [[USACO18OPEN] Talent Show G](https://www.luogu.com.cn/problem/P4377) | [P4377_Talent Show G.cpp](./P4377_Talent%20Show%20G.cpp) | 已通过 | 01 分数规划、二分答案、01 背包 |
 | P4549 | [【模板】裴蜀定理](https://www.luogu.com.cn/problem/P4549) | [P4549_裴蜀定理.cpp](./P4549_裴蜀定理.cpp) | 已通过 | 裴蜀定理、最大公约数 |
 | P4551 | [最长异或路径](https://www.luogu.com.cn/problem/P4551) | [P4551_最长异或路径.cpp](./P4551_最长异或路径.cpp) | 已通过 | 树上前缀异或、DFS、01 字典树 |
+| P4552 | [[Poetize6] IncDec Sequence](https://www.luogu.com.cn/problem/P4552) | [P4552_IncDec Sequence.cpp](./P4552_IncDec%20Sequence.cpp) | 已通过 | 差分、贪心、正负差分配对 |
 | P4568 | [[JLOI2011] 飞行路线](https://www.luogu.com.cn/problem/P4568) | [P4568_飞行路线.cpp](./P4568_飞行路线.cpp) | 已通过 | 分层图、Dijkstra、免费边状态 |
 | P4777 | [【模板】扩展中国剩余定理（EXCRT）](https://www.luogu.com.cn/problem/P4777) | [P4777_扩展中国剩余定理（EXCRT）.cpp](./P4777_扩展中国剩余定理（EXCRT）.cpp) | 已通过 | 扩展中国剩余定理、扩展欧几里得 |
 | P5019 | [[NOIP 2018 提高组] 铺设道路](https://www.luogu.com.cn/problem/P5019) | [P5019_铺设道路.cpp](./P5019_铺设道路.cpp) | 已通过 | 贪心、差分 |
@@ -125,3 +131,7 @@
 > 2026-11-08 新归档 B3692、P1007、P1106、P2197、P4018、U83355。P1007、P1106、P2197、P4018 已在账号公开练习页的 `passed` 列表中确认；B3692 的本地实现尚未完成，U83355 实现完整但无匹配评测记录。
 
 > 2026-11-17 新归档 P1226，已在账号公开练习页的 `passed` 列表中确认。
+
+> 2026-12-16 新归档 P1969、P2004、P2426、P2879、P3377、P4552，均在[账号公开练习页](https://www.luogu.com.cn/user/625985/practice)的 `passed` 列表中。P2004 的两个数组按 `10010 × 10010` 分配，题面上限为 `1000 × 1000`；P2879 按牛的数量 `n` 读取关系，应按关系数 `r` 读取。保留本地原实现并标注差异。
+
+> 同日复核其余 79 题：P5536、P9873 仍只在 `submitted` 列表中，U83355 未找到记录。P5536 本地未完成，P9873 仍为“未通过”，U83355 仍为“待验证”。

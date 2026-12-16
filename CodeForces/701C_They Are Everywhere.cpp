@@ -1,7 +1,7 @@
 // 比赛/平台：Codeforces
 // 题目：701C They Are Everywhere
 // 链接：https://codeforces.com/problemset/problem/701/C
-// 状态：待验证
+// 状态：已通过
 // 算法：滑动窗口、双指针、字符计数
 
 #include<bits/stdc++.h>
